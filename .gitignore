@@ -23,14 +23,8 @@
 *.VC.db
 *.opendb
 
-# Unity build artifacts
-MonoBleedingEdge/
-D3D12/
-*_Data/
-*_BurstDebugInformation_DoNotShip/
+
 *.unitypackage
-*.pdb
-*.mdb
 
 # OS files
 .DS_Store

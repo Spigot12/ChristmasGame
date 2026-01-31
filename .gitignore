@@ -1,0 +1,39 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+[Uu]nity[Pp]ackage[Mm]anager/
+
+# Visual Studio / Rider / JetBrains
+.vs/
+.idea/
+*.sln
+*.csproj
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.VC.db
+*.opendb
+
+# Unity build artifacts
+MonoBleedingEdge/
+D3D12/
+*_Data/
+*_BurstDebugInformation_DoNotShip/
+*.unitypackage
+*.pdb
+*.mdb
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
